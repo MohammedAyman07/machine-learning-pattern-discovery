@@ -149,7 +149,7 @@ The confusion matrix and classification report are included because accuracy alo
 
 ## Report and source material
 
-The accompanying academic report is available separately as a privacy-redacted PDF download. The registration-number row has been removed from that copy. The practical examples are based on the course materials *Machine Learning Basics (Day 1)* and *Day 4 - Unsupervised Learning & Model Evaluation*.
+The practical examples are based on the course materials *Machine Learning Basics (Day 1)* and *Day 4 - Unsupervised Learning & Model Evaluation*.
 
 ---
 
