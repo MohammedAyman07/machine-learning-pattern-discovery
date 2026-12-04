@@ -44,7 +44,7 @@ Rows show the actual class and columns show the predicted class. The diagonal ce
 
 **Requirements:** Python 3.10 or later.
 
-1. Clone your portfolio repository and move into this project directory:
+1. Clone this repository and move into the project directory:
 
    ```bash
    git clone https://github.com/MohammedAyman07/machine-learning-pattern-discovery.git
@@ -137,17 +137,19 @@ The confusion matrix and classification report are included because accuracy alo
 ├── run_ml_miniproject.py
 ├── requirements.txt
 ├── .gitignore
-├── report/
-│   └── Mohammed_Ayman_ML_Report_Public.pdf
+├── tests/
+│   └── test_ml_miniproject.py
+├── .github/
+│   └── workflows/tests.yml
 └── results/
     ├── run_output.txt
-    ├── kmeans_clusters.png
-    └── iris_confusion_matrix.png
+    ├── kmeans_clusters.svg
+    └── iris_confusion_matrix.svg
 ```
 
 ## Report and source material
 
-The `report/` folder contains the academic report prepared for this mini-project. The public copy has the student registration number removed. The practical examples are based on the course materials *Machine Learning Basics (Day 1)* and *Day 4 - Unsupervised Learning & Model Evaluation*.
+The accompanying academic report is available separately as a privacy-redacted PDF download. The registration-number row has been removed from that copy. The practical examples are based on the course materials *Machine Learning Basics (Day 1)* and *Day 4 - Unsupervised Learning & Model Evaluation*.
 
 ---
 
