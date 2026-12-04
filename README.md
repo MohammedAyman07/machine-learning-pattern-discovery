@@ -44,14 +44,16 @@ Rows show the actual class and columns show the predicted class. The diagonal ce
 
 **Requirements:** Python 3.10 or later.
 
-1. Clone this repository and open a terminal in the project directory:
+1. Clone your portfolio repository and move into this project directory:
 
    ```bash
    git clone https://github.com/MohammedAyman07/machine-learning-pattern-discovery.git
    cd machine-learning-pattern-discovery
    ```
 
-2. Create and activate a virtual environment (recommended):
+   Or download this project folder from GitHub.
+2. Open a terminal in the project directory.
+3. Create and activate a virtual environment (recommended):
 
    ```bash
    python -m venv .venv
@@ -69,7 +71,7 @@ Rows show the actual class and columns show the predicted class. The diagonal ce
    source .venv/bin/activate
    ```
 
-3. Install dependencies and run the program:
+4. Install dependencies and run the program:
 
    ```bash
    python -m pip install -r requirements.txt
@@ -78,13 +80,17 @@ Rows show the actual class and columns show the predicted class. The diagonal ce
 
 ## Continuous integration
 
-A GitHub Actions workflow runs the automated checks when this project changes in a push or pull request. The same checks can also be run locally.
+A GitHub Actions workflow runs the automated checks when this project changes in a push or pull request. The same checks can also be run locally with the command below.
+
+### Run the automated checks
+
+The repository includes standard-library `unittest` checks for the split sizes, K-Means outputs, Iris evaluation, and generated plot files:
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-The repository includes the recorded `results/run_output.txt` and two SVG visualizations. Running the script creates or refreshes these files in `results/`:
+The repository includes the recorded `results/run_output.txt` and the two SVG visualizations displayed above. Running the script creates or refreshes these files in `results/`:
 
 - `run_output.txt` - dataset details, metrics, confusion matrix, cluster labels, and centroids.
 - `kmeans_clusters.png` and `kmeans_clusters.svg` - scatter plot of the three learned clusters and their centroids.
@@ -131,22 +137,17 @@ The confusion matrix and classification report are included because accuracy alo
 ├── run_ml_miniproject.py
 ├── requirements.txt
 ├── .gitignore
-├── .github/
-│   └── workflows/
-│       └── tests.yml
 ├── report/
 │   └── Mohammed_Ayman_ML_Report_Public.pdf
-├── tests/
-│   └── test_ml_miniproject.py
 └── results/
     ├── run_output.txt
-    ├── kmeans_clusters.svg
-    └── iris_confusion_matrix.svg
+    ├── kmeans_clusters.png
+    └── iris_confusion_matrix.png
 ```
 
 ## Report and source material
 
-The `report/` folder contains the academic report for this mini-project. The public PDF copy has the complete registration-number row removed using PDF redaction; the registration label and number are no longer present in the page text or rendered cover. The practical examples are based on the course materials *Machine Learning Basics (Day 1)* and *Day 4 - Unsupervised Learning & Model Evaluation*.
+The `report/` folder contains the academic report prepared for this mini-project. The public copy has the student registration number removed. The practical examples are based on the course materials *Machine Learning Basics (Day 1)* and *Day 4 - Unsupervised Learning & Model Evaluation*.
 
 ---
 
